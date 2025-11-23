@@ -2,6 +2,7 @@
 using namespace std;
 
 int add(int a, int b) {
+    cout << "Performing addition..." << endl;
     return a + b;
 }
 
