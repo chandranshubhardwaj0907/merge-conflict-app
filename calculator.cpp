@@ -2,7 +2,7 @@
 using namespace std;
 
 int add(int a, int b) {
-    cout << "Adding numbers..." << endl;
+    cout << "Performing addition..." << endl;
     return a + b;
 }
 
